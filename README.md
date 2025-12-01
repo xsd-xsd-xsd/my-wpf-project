@@ -20,14 +20,26 @@
 
 ### 👥 Управление пользователями
 - 📝 **Добавление** новых пользователей
+- <img width="338" height="245" alt="image" src="https://github.com/user-attachments/assets/09f60d63-d6f7-4fb0-826f-f5ccfc62137b" />
+
 - ✏️ **Редактирование** данных пользователей
 - 🗑️ **Удаление** пользователей (с ограничениями по ролям)
+- <img width="782" height="492" alt="image" src="https://github.com/user-attachments/assets/a1d89386-a51c-457b-87f0-833e00f5d2d2" />
+
 - 🔍 **Поиск** пользователей по логину
+- <img width="784" height="494" alt="image" src="https://github.com/user-attachments/assets/038a95f5-df80-4884-adf7-d4ce71f07868" />
+
 - 📊 **Сортировка** по различным параметрам
 
 ### 🚗 Управление автомобилями
+<img width="786" height="495" alt="image" src="https://github.com/user-attachments/assets/bd1a90fd-4bcb-4fef-b502-72a375fdf719" />
+
 - 🆕 **Добавление** новых автомобилей в базу
+- <img width="788" height="493" alt="image" src="https://github.com/user-attachments/assets/dd3309f6-df16-4d8a-b02c-ba51baa2d257" />
+
 - 📝 **Редактирование** информации об автомобилях
+- <img width="784" height="493" alt="image" src="https://github.com/user-attachments/assets/39f6423d-75df-4759-8795-41d1f3e9ebbd" />
+
 - ❌ **Удаление** автомобилей из системы
 - 📋 **Просмотр** всего каталога автомобилей
 
